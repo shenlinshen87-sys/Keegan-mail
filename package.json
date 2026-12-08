@@ -1,0 +1,20 @@
+{
+  "name": "keegan-mail-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "imapflow": "1.0.181",
+    "mailparser": "3.7.4",
+    "nodemailer": "6.10.1"
+  },
+  "devDependencies": {
+    "vercel": "41.7.8"
+  }
+}
